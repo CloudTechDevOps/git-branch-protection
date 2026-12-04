@@ -3,7 +3,7 @@ from transformers import pipeline
 
 pipe = pipeline(
     "text-generation",
-    model="Qwen/Qwen2.5-0.5B-Instruct",
+    model="Qwen/Qwen2.5-0.5C-Instruct",
     device_map="auto"
 )
 
@@ -16,7 +16,7 @@ messages = [
 
 output = pipe(
     messages,
-    max_new_tokens=200,
+    max_new_tokens=400,
     do_sample=True,
     temperature=0.7
 )
